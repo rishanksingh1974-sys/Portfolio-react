@@ -1,0 +1,10 @@
+/* App shell: navbar on top, footer pushed to the bottom on short pages */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app__main {
+  flex: 1;
+}

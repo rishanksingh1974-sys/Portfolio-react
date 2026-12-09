@@ -1,0 +1,38 @@
+.project-group {
+  margin-bottom: 56px;
+}
+
+.project-group:last-child {
+  margin-bottom: 0;
+}
+
+.project-group__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.project-group__title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+/* Featured (major) projects get a single, wider card instead of a full row */
+.project-group__grid--featured {
+  max-width: 620px;
+}
+
+@media (max-width: 768px) {
+  .project-group__title {
+    font-size: 1.35rem;
+  }
+
+  .project-group__grid--featured {
+    max-width: 100%;
+  }
+}

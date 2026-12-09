@@ -1,0 +1,68 @@
+/*
+ * Design tokens — the single source of truth for colours, type, spacing
+ * and motion. To re-theme the whole portfolio, change values here only.
+ */
+:root {
+  /* ---------- Colour: backgrounds & surfaces ---------- */
+  --color-bg: #110d0e;               /* page background: deep espresso-black */
+  --color-surface: #1a1416;          /* cards */
+  --color-surface-raised: #241b1d;   /* top of card gradient / hover */
+  --color-surface-sunken: #0b0809;   /* terminal, image placeholders */
+
+  /* Soft background glows (wine + gold) give the page depth */
+  --color-glow-wine: rgba(128, 36, 54, 0.32);
+  --color-glow-gold: rgba(217, 183, 126, 0.1);
+
+  /* ---------- Colour: text ---------- */
+  --color-text: #f4ece2;             /* headings & primary text */
+  --color-text-muted: #c2b5a9;       /* body copy */
+  --color-text-subtle: #8f837a;      /* captions, meta */
+
+  /* ---------- Colour: brand accent (champagne gold) ---------- */
+  --color-accent: #d9b77e;
+  --color-accent-strong: #f0d6a8;    /* hover / highlight */
+  --color-accent-soft: rgba(217, 183, 126, 0.1);
+  --color-accent-contrast: #1a1210;  /* text placed on a gold background */
+  --color-secondary: #e08a9b;        /* rose — used sparingly in gradients */
+
+  --gradient-accent: linear-gradient(100deg, var(--color-accent-strong) 0%, var(--color-accent) 45%, var(--color-secondary) 100%);
+
+  /* ---------- Colour: borders ---------- */
+  --color-border: rgba(217, 183, 126, 0.16);
+  --color-border-strong: rgba(217, 183, 126, 0.45);
+
+  /* ---------- Colour: status ---------- */
+  --color-success: #7dd3a0;
+  --color-success-soft: rgba(125, 211, 160, 0.1);
+
+  /* ---------- Colour: code syntax (terminal on Home) ---------- */
+  --syntax-keyword: var(--color-accent);
+  --syntax-variable: #8fb8ff;
+  --syntax-key: #f2a68f;
+  --syntax-string: #b9e38f;
+
+  /* ---------- Typography ---------- */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+  --font-script: "Dancing Script", "Segoe Script", cursive;
+
+  /* ---------- Shape ---------- */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* ---------- Elevation ---------- */
+  --shadow-card: 0 12px 30px rgba(0, 0, 0, 0.45);
+  --shadow-card-hover: 0 20px 44px rgba(0, 0, 0, 0.6), 0 0 22px rgba(217, 183, 126, 0.12);
+  --shadow-accent: 0 6px 18px rgba(217, 183, 126, 0.3);
+
+  /* ---------- Motion ---------- */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration: 0.25s;
+
+  /* ---------- Layout ---------- */
+  --content-width: 1140px;
+
+  color-scheme: dark;
+}

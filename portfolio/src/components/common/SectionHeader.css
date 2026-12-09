@@ -1,0 +1,51 @@
+.section-header {
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.section-header__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+/* Short gold lines on either side of the eyebrow label */
+.section-header__eyebrow::before,
+.section-header__eyebrow::after {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: var(--color-border-strong);
+}
+
+.section-header__title {
+  margin-bottom: 12px;
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  color: var(--color-text);
+}
+
+.section-header__description {
+  max-width: 620px;
+  margin: 0 auto;
+  font-size: 1.02rem;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 768px) {
+  .section-header {
+    margin-bottom: 36px;
+  }
+
+  .section-header__description {
+    font-size: 0.95rem;
+  }
+}

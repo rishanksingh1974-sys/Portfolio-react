@@ -1,0 +1,76 @@
+.footer {
+  margin-top: 60px;
+  padding: 36px 20px 40px;
+  text-align: center;
+  background: linear-gradient(180deg, transparent 0%, var(--color-surface-sunken) 100%);
+  border-top: 1px solid var(--color-border);
+}
+
+.footer__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Cursive signature */
+.footer__signature {
+  font-family: var(--font-script);
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 1px;
+  color: var(--color-accent);
+  text-shadow: 0 0 16px rgba(217, 183, 126, 0.3);
+  transform: rotate(-2deg);
+  transition:
+    transform 0.3s var(--ease),
+    color 0.3s var(--ease);
+  user-select: none;
+}
+
+.footer__signature:hover {
+  color: var(--color-accent-strong);
+  transform: rotate(0deg) scale(1.06);
+}
+
+.footer__motto {
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  color: var(--color-text-muted);
+}
+
+.footer__divider {
+  width: 70px;
+  height: 1px;
+  margin: 6px 0;
+  background: linear-gradient(90deg, transparent, var(--color-border-strong), transparent);
+}
+
+.footer__copyright {
+  font-size: 0.84rem;
+  color: var(--color-text-subtle);
+}
+
+.footer__name {
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+@media (max-width: 600px) {
+  .footer {
+    margin-top: 40px;
+    padding: 28px 16px 32px;
+  }
+
+  .footer__signature {
+    font-size: 2.3rem;
+  }
+
+  .footer__motto {
+    font-size: 0.86rem;
+  }
+}
